@@ -1,0 +1,14 @@
+# Ertugrul: Winter Frontier (Android)
+
+Build the APK in one of two ways.
+
+## GitHub (no Android tools needed)
+1. Create a repository and upload everything in this folder, including the hidden `.github` folder.
+2. Open the Actions tab, choose "Build APK" and wait for it to finish.
+3. Download `WinterFrontier-apk` from the run, unzip it, and open `app-debug.apk` on your phone.
+4. Android asks you to allow installs from that source.
+
+## Android Studio
+Open this folder, let it sync, then choose Build > Build APK(s).
+
+This is a debug build for your own testing. Publishing to Google Play needs a signed release build.
